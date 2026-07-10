@@ -93,8 +93,7 @@ taskflow_main/
 
 ## Screenshots
 
-_Add screenshots of the login page, signup page, and dashboard to
-`assets/screenshots/` and reference them here._
+![image alt](https://github.com/prasanna140/taskflow_main_project/blob/ed8d5e06a2a06e0d01cb0c400d3157e55b37a5c0/taskflow_showcases.png)
 
 ## Future improvements
 
